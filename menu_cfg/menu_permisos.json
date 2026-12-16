@@ -1,0 +1,103 @@
+{
+    "usuarios":  {
+                     "BETO":  [
+                                  "litoral",
+                                  "pagos",
+                                  "stock",
+                                  "movimientos",
+                                  "control_fc",
+                                  "generar_factura",
+                                  "movimientos_mp"
+                              ],
+                     "CARLOS":  [
+                                    "stock",
+                                    "movimientos",
+                                    "etiquetas",
+                                    "variacion_precios"
+                                ],
+                     "CESAR":  [
+                                   "admin",
+                                   "litoral",
+                                   "pagos",
+                                   "stock",
+                                   "movimientos",
+                                   "etiquetas",
+                                   "ordenes_st",
+                                   "seguimiento_st",
+                                   "aviso_preventivo",
+                                   "control_fc",
+                                   "control_or_rt",
+                                   "generar_factura",
+                                   "vinculos",
+                                   "control_sectores",
+                                   "variacion_precios",
+                                   "actualizacion_precios",
+                                   "movimientos_mp",
+                                   "comprobantes_relacionados",
+                                   "comparador_fiserv",
+                                   "comparador_precios",
+                                   "ctacte_prov",
+                                  "libro_iva",
+                                  "control_diario_pagos",
+                                  "clientes_litoral_web",
+                                   "tareas",
+                                   "usuarios"
+                               ],
+                     "FACU":  [
+                                  "admin",
+                                  "litoral",
+                                  "pagos",
+                                  "stock",
+                                  "movimientos",
+                                  "etiquetas",
+                                  "ordenes_st",
+                                  "seguimiento_st",
+                                  "aviso_preventivo",
+                                  "actualizacion_precios",
+                                  "comparador_precios"
+                              ],
+                     "FRANCO":  [
+                                    "stock",
+                                    "movimientos",
+                                    "etiquetas",
+                                    "variacion_precios"
+                                ],
+                     "JUAN":  [
+                                  "stock",
+                                  "movimientos",
+                                  "etiquetas"
+                              ],
+                     "OSCAR":  [
+                                   "admin",
+                                   "litoral",
+                                   "pagos",
+                                   "stock",
+                                   "movimientos",
+                                   "ordenes_st",
+                                   "seguimiento_st",
+                                   "aviso_preventivo"
+                               ],
+                     "PAO":  [
+                                 "litoral"
+                             ],
+                     "ROCIO":  [
+                                   "pagos",
+                                   "movimientos_mp",
+                                   "ctacte_prov"
+                               ],
+                     "ROMINA":  [
+                                    "pagos",
+                                    "control_or_rt",
+                                    "movimientos_mp",
+                                    "comparador_fiserv",
+                                    "ctacte_prov"
+                                ],
+                     "SEBAM":  [
+                                   "ordenes_st",
+                                   "seguimiento_st",
+                                   "aviso_preventivo"
+                               ]
+                 },
+    "modificado":  "2026-12-04 10:02:29",
+    "por":  "CESAR"
+}
